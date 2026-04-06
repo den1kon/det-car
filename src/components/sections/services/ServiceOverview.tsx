@@ -18,17 +18,18 @@ const ServiceOverview: React.FC<ServiceOverviewProps> = ({
   const { t } = useTranslation();
 
   const cleaningType = React.useMemo(() => {
-    if (title.toLowerCase() === "classic 1") {
-      return t("servicesSection.insideCleaning");
+    switch (packageKey) {
+      case "classicOne":
+        return t("servicesSection.insideCleaning");
+      case "classicTwo":
+      case "DeLuxe":
+        return t("servicesSection.outsideCleaning");
+      case "premium":
+      case "Luxe":
+      default:
+        return t("servicesSection.bothCleaning");
     }
-    if (title.toLowerCase() === "classic 2") {
-      return t("servicesSection.outsideCleaning");
-    }
-    if (packageKey === "DeLuxe" || packageKey === "premium") {
-      return t("servicesSection.outsideCleaning");
-    }
-    return t("servicesSection.bothCleaning");
-  }, [packageKey, title, t]);
+  }, [packageKey, t]);
 
   return (
     <Card className="!patterned-bg relative w-full max-w-[400px] overflow-hidden rounded-3xl border-4 !border-myColor-orange !text-myColor-white shadow-lg">

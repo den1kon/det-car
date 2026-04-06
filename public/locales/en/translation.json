@@ -20,12 +20,6 @@
   "servicesSection": {
     "title": "Services",
     "pricePrefix": "from",
-    "sizeSelector": {
-      "title": "Select your vehicle size:",
-      "small": "Small",
-      "medium": "Medium",
-      "big": "Large"
-    },
     "packages": {
       "classicOne": {
         "title": "Classic 1",
@@ -135,7 +129,48 @@
         }
       },
       "premium": {
-        "title": "Premium"
+        "title": "Premium",
+        "services": {
+          "carWashByHand": {
+            "title": "Hand wash, including:",
+            "subItems": [
+              "Wheels",
+              "Windows (inside and outside)",
+              "Tire care"
+            ]
+          },
+          "chemicalCleaning": {
+            "title": "Complete interior and trunk chemical cleaning, including:",
+            "subItems": [
+              "Seats",
+              "Carpets",
+              "Mats",
+              "Ceiling",
+              "Door panels",
+              "All plastic parts",
+              "Cleaning of doorways"
+            ]
+          },
+          "carPolish": {
+            "title": "Three-step car polishing:",
+            "firstStep": {
+              "title": "First step:",
+              "subItems": ["Deep scratch removal"]
+            },
+            "secondStep": {
+              "title": "Second step:",
+              "subItems": [
+                "Color restoration",
+                "Gloss enhancement",
+                "Scratch removal"
+              ]
+            },
+            "thirdStep": {
+              "title": "Third step:",
+              "subItems": ["Anti-hologram"]
+            }
+          }
+        }
       }
     },
     "additionalServices": {
@@ -156,6 +191,9 @@
     "insideCleaning": "Interior cleaning",
     "outsideCleaning": "Exterior cleaning",
     "bothCleaning": "Interior and exterior cleaning"
+  },
+  "serviceDetailPage": {
+    "noPackageSelected": "No package selected. Please go back and choose a package."
   },
   "aboutSection": {
     "title": "About us",

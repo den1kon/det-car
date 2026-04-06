@@ -19,12 +19,7 @@
     },
     "servicesSection": {
         "title": "Hizmetler",
-        "sizeSelector": {
-            "title": "Aracınızın boyutunu seçin:",
-            "small": "Küçük",
-            "medium": "Orta",
-            "big": "Büyük"
-        },
+        "pricePrefix": "En az",
         "packages": {
             "classicOne": {
                 "title": "Classic 1",
@@ -153,7 +148,52 @@
                 }
             },
             "premium": {
-                "title": "Premium"
+                "title": "Premium",
+                "services": {
+                    "carWashByHand": {
+                        "title": "Elle yıkama, şunlar dahil:",
+                        "subItems": [
+                            "Jantlar",
+                            "Camlar (iç ve dış)",
+                            "Lastik bakımı"
+                        ]
+                    },
+                    "chemicalCleaning": {
+                        "title": "İç ve bagaj bölmesi için tam kimyasal temizlik, şunlar dahil:",
+                        "subItems": [
+                            "Koltuklar",
+                            "Halılar",
+                            "Paspaslar",
+                            "Tavan",
+                            "Kapı panelleri",
+                            "Tüm plastik parçalar",
+                            "Kapı girişlerinin temizliği"
+                        ]
+                    },
+                    "carPolish": {
+                        "title": "Üç aşamalı cila:",
+                        "firstStep": {
+                            "title": "Birinci aşama:",
+                            "subItems": [
+                                "Derin çizik giderme"
+                            ]
+                        },
+                        "secondStep": {
+                            "title": "İkinci aşama:",
+                            "subItems": [
+                                "Renk onarımı",
+                                "Parlaklık artırma",
+                                "Çizik giderme"
+                            ]
+                        },
+                        "thirdStep": {
+                            "title": "Üçüncü aşama:",
+                            "subItems": [
+                                "Anti-hologram"
+                            ]
+                        }
+                    }
+                }
             }
         },
         "additionalServices": {
@@ -170,7 +210,13 @@
             "big": "Büyük"
         },
         "overallPrice": "Toplam fiyat:",
-        "choosePackage": "Bu paketi seçin"
+        "choosePackage": "Bu paketi seçin",
+        "insideCleaning": "İç temizlik",
+        "outsideCleaning": "Dış temizlik",
+        "bothCleaning": "İç ve dış temizlik"
+    },
+    "serviceDetailPage": {
+        "noPackageSelected": "Paket seçilmedi. Lütfen geri dönün ve bir paket seçin."
     },
     "aboutSection": {
         "title": "Hakkımızda",

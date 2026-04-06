@@ -6,8 +6,8 @@
     "logoAlt": "Det-Car Logo"
   },
   "hero": {
-    "title": "Perfektion im Detail",
-    "subtitle": "Professionelle Rundum-betreuung für Ihr Fahrzeug",
+    "title": "Detailing Service",
+    "subtitle": "Professionelle Autoaufbereitung Frankfurt am Main",
     "backgroundAlt": "Oldtimer-Innenraum eines Autos",
     "contactPopover": {
       "title": "Kontakt",
@@ -20,12 +20,6 @@
   "servicesSection": {
     "title": "Dienstleistungen",
     "pricePrefix": "ab",
-    "sizeSelector": {
-      "title": "Wählen Sie die Größe Ihres Fahrzeugs:",
-      "small": "Klein",
-      "medium": "Mittel",
-      "big": "Groß"
-    },
     "packages": {
       "classicOne": {
         "title": "Classic 1",
@@ -143,7 +137,48 @@
         }
       },
       "premium": {
-        "title": "Premium"
+        "title": "Premium",
+        "services": {
+          "carWashByHand": {
+            "title": "Autowäsche von Hand, einschließlich:",
+            "subItems": [
+              "Autoräder",
+              "Autoscheiben (innen und außen)",
+              "Reifenpflege"
+            ]
+          },
+          "chemicalCleaning": {
+            "title": "Vollständige chemische Innen- und Kofferraumreinigung, einschließlich:",
+            "subItems": [
+              "Sitze",
+              "Teppiche",
+              "Bodenmatten",
+              "Decke",
+              "Türverkleidungen",
+              "alle Kunststoffteile",
+              "Reinigung der Türöffnungen"
+            ]
+          },
+          "carPolish": {
+            "title": "Autopolitur in drei Stufen",
+            "firstStep": {
+              "title": "erste Stufe:",
+              "subItems": ["Entfernung von tiefen Kratzern"]
+            },
+            "secondStep": {
+              "title": "zweite Stufe:",
+              "subItems": [
+                "Farbrestauration",
+                "Glanzverstärkung",
+                "Beseitigung kleinerer Kratzer"
+              ]
+            },
+            "thirdStep": {
+              "title": "dritte Stufe:",
+              "subItems": ["Anti-Hologramm"]
+            }
+          }
+        }
       }
     },
     "additionalServices": {
@@ -164,6 +199,9 @@
     "insideCleaning": "Innenreinigung",
     "outsideCleaning": "Außenreinigung",
     "bothCleaning": "Innen- und Außenreinigung"
+  },
+  "serviceDetailPage": {
+    "noPackageSelected": "Kein Paket ausgewählt. Bitte gehen Sie zurück und wählen Sie ein Paket."
   },
   "aboutSection": {
     "title": "Über uns",

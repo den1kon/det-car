@@ -19,12 +19,7 @@
     },
     "servicesSection": {
         "title": "Послуги",
-        "sizeSelector": {
-            "title": "Оберіть розмір вашого автомобіля:",
-            "small": "Малий",
-            "medium": "Середній",
-            "big": "Великий"
-        },
+        "pricePrefix": "від",
         "packages": {
             "classicOne": {
                 "title": "Classic 1",
@@ -153,7 +148,52 @@
                 }
             },
             "premium": {
-                "title": "Premium"
+                "title": "Premium",
+                "services": {
+                    "carWashByHand": {
+                        "title": "Ручне миття, включаючи:",
+                        "subItems": [
+                            "Диски",
+                            "Вікна (всередині та ззовні)",
+                            "Догляд за шинами"
+                        ]
+                    },
+                    "chemicalCleaning": {
+                        "title": "Повна хімчистка салону та багажного відділення, включаючи:",
+                        "subItems": [
+                            "Сидіння",
+                            "Килимки",
+                            "Коврики",
+                            "Стеля",
+                            "Дверні панелі",
+                            "Усі пластикові деталі",
+                            "Прибирання дверних пройомів"
+                        ]
+                    },
+                    "carPolish": {
+                        "title": "Полірування автомобіля у три етапи:",
+                        "firstStep": {
+                            "title": "Перший етап:",
+                            "subItems": [
+                                "Видалення глибоких подряпин"
+                            ]
+                        },
+                        "secondStep": {
+                            "title": "Другий етап:",
+                            "subItems": [
+                                "Відновлення кольору",
+                                "Надання блиску",
+                                "Видалення дрібних подряпин"
+                            ]
+                        },
+                        "thirdStep": {
+                            "title": "Третій етап:",
+                            "subItems": [
+                                "Антиголограма"
+                            ]
+                        }
+                    }
+                }
             }
         },
         "additionalServices": {
@@ -170,7 +210,13 @@
             "big": "Великий"
         },
         "overallPrice": "Загальна ціна:",
-        "choosePackage": "Обрати цей пакет"
+        "choosePackage": "Обрати цей пакет",
+        "insideCleaning": "Чистка салону",
+        "outsideCleaning": "Чистка кузова",
+        "bothCleaning": "Чистка салону та кузова"
+    },
+    "serviceDetailPage": {
+        "noPackageSelected": "Пакет не обрано. Поверніться назад і оберіть пакет."
     },
     "aboutSection": {
         "title": "Про нас",

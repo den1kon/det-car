@@ -19,12 +19,7 @@
     },
     "servicesSection": {
         "title": "الخدمات",
-        "sizeSelector": {
-            "title": "اختر حجم سيارتك:",
-            "small": "صغير",
-            "medium": "متوسط",
-            "big": "كبير"
-        },
+        "pricePrefix": "ابتداءً من",
         "packages": {
             "classicOne": {
                 "title": "Classic 1",
@@ -153,7 +148,52 @@
                 }
             },
             "premium": {
-                "title": "Premium"
+                "title": "Premium",
+                "services": {
+                    "carWashByHand": {
+                        "title": "غسيل يدوي للسيارة، يتضمن:",
+                        "subItems": [
+                            "العجلات",
+                            "النوافذ (داخلي وخارجي)",
+                            "العناية بالإطارات"
+                        ]
+                    },
+                    "chemicalCleaning": {
+                        "title": "تنظيف كيميائي كامل للداخلية وصندوق السيارة، يتضمن:",
+                        "subItems": [
+                            "المقاعد",
+                            "السجاد",
+                            "الحصائر",
+                            "السقف",
+                            "لوحات الأبواب",
+                            "جميع الأجزاء البلاستيكية",
+                            "تنظيف فتحات الأبواب"
+                        ]
+                    },
+                    "carPolish": {
+                        "title": "تلميع السيارة على ثلاث مراحل:",
+                        "firstStep": {
+                            "title": "المرحلة الأولى:",
+                            "subItems": [
+                                "إزالة الخدوش العميقة"
+                            ]
+                        },
+                        "secondStep": {
+                            "title": "المرحلة الثانية:",
+                            "subItems": [
+                                "إعادة اللون",
+                                "تعزيز اللمعان",
+                                "إزالة الخدوش"
+                            ]
+                        },
+                        "thirdStep": {
+                            "title": "المرحلة الثالثة:",
+                            "subItems": [
+                                "إزالة الهولوجرام"
+                            ]
+                        }
+                    }
+                }
             }
         },
         "additionalServices": {
@@ -170,7 +210,13 @@
             "big": "كبير"
         },
         "overallPrice": "السعر الإجمالي:",
-        "choosePackage": "اختر هذه الحزمة"
+        "choosePackage": "اختر هذه الحزمة",
+        "insideCleaning": "تنظيف الداخلية",
+        "outsideCleaning": "تنظيف الخارجية",
+        "bothCleaning": "تنظيف الداخلية والخارجية"
+    },
+    "serviceDetailPage": {
+        "noPackageSelected": "لم يتم اختيار باقة. يرجى العودة واختيار باقة."
     },
     "aboutSection": {
         "title": "من نحن",

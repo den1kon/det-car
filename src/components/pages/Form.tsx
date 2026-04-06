@@ -5,6 +5,7 @@ import { Loader2 } from "lucide-react";
 import emailjs from "@emailjs/browser";
 import "./Form.css";
 import { useTranslation } from "react-i18next";
+import { translateVehicleSize } from "@/components/sections/services/vehicleSizeI18n";
 
 const Form: React.FC = () => {
   const { t } = useTranslation();
@@ -53,7 +54,7 @@ const Form: React.FC = () => {
       user_phone: formValues.phone,
       selected_package: t(formValues.selectedPackage),
       selected_extras: selectedExtras.join(", "), // Convert array to string
-      selected_size: formValues.selectedSize, // Ensure selectedSize is included here
+      selected_size: translateVehicleSize(t, formValues.selectedSize),
     };
 
     // Send email via EmailJS
@@ -183,7 +184,9 @@ const Form: React.FC = () => {
               <h3 className="text-sm font-medium text-myColor-lightGray">
                 {t("form.selectedVehicleSize")}
               </h3>
-              <p className="text-myColor-white">{formValues.selectedSize}</p>
+              <p className="text-myColor-white">
+                {translateVehicleSize(t, formValues.selectedSize)}
+              </p>
             </div>
           )}
 

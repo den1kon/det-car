@@ -7,21 +7,21 @@ export const servicesData: Record<ServiceSize, Record<string, { price: string }>
     classicTwo: { price: "€200" },
     Luxe: { price: "€350" },
     DeLuxe: { price: "€400" },
-    premium: { price: "€400" },
+    premium: { price: "€550" },
   },
   mittel: {
     classicOne: { price: "€200" },
     classicTwo: { price: "€300" },
     Luxe: { price: "€450" },
     DeLuxe: { price: "€600" },
-    premium: { price: "€600" },
+    premium: { price: "€750" },
   },
   gross: {
     classicOne: { price: "€250" },
     classicTwo: { price: "€400" },
     Luxe: { price: "€550" },
     DeLuxe: { price: "€800" },
-    premium: { price: "€800" },
+    premium: { price: "€950" },
   },
 };
 export const ServicePackages = [
@@ -249,56 +249,50 @@ export const ServicePackages = [
     services: [
       {
         description:
-          "servicesSection.packages.DeLuxe.services.carWashByHand.title",
-
+          "servicesSection.packages.premium.services.carWashByHand.title",
         subItems: [
-
-            "servicesSection.packages.DeLuxe.services.carWashByHand.subItems.0",
-
-
-            "servicesSection.packages.DeLuxe.services.carWashByHand.subItems.1",
-
+          "servicesSection.packages.premium.services.carWashByHand.subItems.0",
+          "servicesSection.packages.premium.services.carWashByHand.subItems.1",
+          "servicesSection.packages.premium.services.carWashByHand.subItems.2",
         ],
       },
       {
         description:
-          "servicesSection.packages.DeLuxe.services.carPolish.title",
-
+          "servicesSection.packages.premium.services.chemicalCleaning.title",
+        subItems: [
+          "servicesSection.packages.premium.services.chemicalCleaning.subItems.0",
+          "servicesSection.packages.premium.services.chemicalCleaning.subItems.1",
+          "servicesSection.packages.premium.services.chemicalCleaning.subItems.2",
+          "servicesSection.packages.premium.services.chemicalCleaning.subItems.3",
+          "servicesSection.packages.premium.services.chemicalCleaning.subItems.4",
+          "servicesSection.packages.premium.services.chemicalCleaning.subItems.5",
+          "servicesSection.packages.premium.services.chemicalCleaning.subItems.6",
+        ],
+      },
+      {
+        description: "servicesSection.packages.premium.services.carPolish.title",
       },
       {
         description:
-          "servicesSection.packages.DeLuxe.services.carPolish.firstStep.title",
-
+          "servicesSection.packages.premium.services.carPolish.firstStep.title",
         subItems: [
-
-            "servicesSection.packages.DeLuxe.services.carPolish.firstStep.subItems.0",
-
+          "servicesSection.packages.premium.services.carPolish.firstStep.subItems.0",
         ],
       },
       {
         description:
-          "servicesSection.packages.DeLuxe.services.carPolish.secondStep.title",
-
+          "servicesSection.packages.premium.services.carPolish.secondStep.title",
         subItems: [
-
-            "servicesSection.packages.DeLuxe.services.carPolish.secondStep.subItems.0",
-
-
-            "servicesSection.packages.DeLuxe.services.carPolish.secondStep.subItems.1",
-
-
-            "servicesSection.packages.DeLuxe.services.carPolish.secondStep.subItems.2",
-
+          "servicesSection.packages.premium.services.carPolish.secondStep.subItems.0",
+          "servicesSection.packages.premium.services.carPolish.secondStep.subItems.1",
+          "servicesSection.packages.premium.services.carPolish.secondStep.subItems.2",
         ],
       },
       {
         description:
-          "servicesSection.packages.DeLuxe.services.carPolish.thirdStep.title",
-
+          "servicesSection.packages.premium.services.carPolish.thirdStep.title",
         subItems: [
-
-            "servicesSection.packages.DeLuxe.services.carPolish.thirdStep.subItems.0",
-
+          "servicesSection.packages.premium.services.carPolish.thirdStep.subItems.0",
         ],
       },
     ],
